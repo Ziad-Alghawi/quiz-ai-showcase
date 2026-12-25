@@ -6,14 +6,15 @@
 
 [![Live demo](https://img.shields.io/badge/Live_demo-quiz.ziadalghawi.com-1660ff)](https://quiz.ziadalghawi.com)
 [![Lighthouse](https://img.shields.io/badge/Lighthouse-99%2B_in_every_category-0cce6b)](#tests-and-ci)
-[![Source code: on request](https://img.shields.io/badge/Source_code-on_request-lightgrey)](#source-code)
+[![Source code: private](https://img.shields.io/badge/Source_code-private-lightgrey)](#source-code)
 
 [Live demo](https://quiz.ziadalghawi.com) · [Features](#features) · [Tech stack](#tech-stack) · [Architecture](#architecture) · [Tests and CI](#tests-and-ci) · [Source code](#source-code)
 
 </div>
 
-This repository shows how Quiz AI works and how it is built. The source code lives in a private
-repository; see [Source code](#source-code) to get access.
+This repository shows what Quiz AI does and how it is built: screenshots, a demo GIF, the
+architecture and the stack. The source code is private and is not shared or handed out, but I'm
+happy to show it and walk you through it in a call. See [Source code](#source-code).
 
 ## Live demo
 
@@ -272,15 +273,17 @@ flowchart LR
 
 ## Source code
 
-The code is in a private repository, so that the work can't be copied into another product.
-Recruiters and hiring teams can get read access for a review: send me a message on
-[LinkedIn](https://www.linkedin.com/in/ziad-alghawi) with your company and GitHub username, and I
-will add you, or walk you through the code in a call.
+The source code is in a private repository and is not shared, copied or handed out. If you are
+hiring and want to see how it is written, I'm happy to show it: we can go through the code together
+in a call, on a shared screen.
+
+- Book a call: [cal.com/ziad-alghawi/intro](https://cal.com/ziad-alghawi/intro)
+- Or send me a message on [LinkedIn](https://www.linkedin.com/in/ziad-alghawi)
 
 ## Author
 
-Built by **Ziad Alghawi**: [GitHub](https://github.com/Ziad-Alghawi) ·
-[LinkedIn](https://www.linkedin.com/in/ziad-alghawi)
+Built by **Ziad Alghawi**: [Portfolio](https://ziadalghawi.com) ·
+[LinkedIn](https://www.linkedin.com/in/ziad-alghawi) · [GitHub](https://github.com/Ziad-Alghawi)
 
 ## License
 
